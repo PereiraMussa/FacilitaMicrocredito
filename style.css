@@ -1,0 +1,48 @@
+/* Configurações Globais */
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Loader Animado */
+.loader {
+    border: 3px solid #f3f3f3;
+    border-top: 3px solid #10b981;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    animation: spin 1s linear infinite;
+    display: none;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Efeito Corporativo nos Cards */
+.corp-card {
+    transition: all 0.3s ease;
+}
+.corp-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.15);
+}
+
+/* Utilitário de Input (Reutilizável no CSS para limpar o HTML) */
+.form-input {
+    width: 100%;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    border: 1px solid #d1d5db; /* gray-300 */
+    outline: none;
+    transition: all 0.2s;
+}
+.dark .form-input {
+    background-color: #1f2937; /* gray-800 */
+    border-color: #4b5563; /* gray-600 */
+    color: white;
+}
+.form-input:focus {
+    box-shadow: 0 0 0 2px #10b981; /* ring-brand-500 */
+    border-color: transparent;
+}

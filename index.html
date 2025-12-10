@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facilita Microcrédito</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#ecfdf5', 100: '#d1fae5', 500: '#10b981',
+                            600: '#059669', 800: '#065f46', 900: '#064e3b',
+                        }
+                    },
+                    fontFamily: { sans: ['Inter', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-50 text-gray-800 dark:bg-gray-900 dark:text-gray-100 transition-colors duration-300">
+
+    <header class="fixed w-full z-50 top-0 transition-all duration-300 backdrop-blur-md bg-white/80 dark:bg-gray-900/90 border-b border-gray-200 dark:border-gray-800" id="navbar">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold flex items-center gap-2 text-brand-800 dark:text-brand-500">
+                <i class="fa-solid fa-seedling"></i>
+                <span>Facilita<span class="text-brand-600">Crédito</span></span>
+            </div>
+            <nav class="hidden md:flex space-x-8 text-sm font-semibold" id="desktop-menu"></nav>
+            <div class="flex items-center gap-4">
+                <button id="theme-toggle" class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-800 transition-colors" aria-label="Alternar Tema">
+                    <i class="fa-solid fa-moon dark:hidden text-gray-600"></i>
+                    <i class="fa-solid fa-sun hidden dark:block text-yellow-400"></i>
+                </button>
+                <button id="mobile-menu-btn" class="md:hidden text-2xl text-gray-700 dark:text-white">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-gray-900 border-t dark:border-gray-800 p-4 absolute w-full shadow-lg">
+            <nav class="flex flex-col space-y-4" id="mobile-nav-links"></nav>
+        </div>
+    </header>
+
+    <section id="home" class="relative pt-32 pb-20 overflow-hidden">
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 bg-brand-200 dark:bg-brand-900 rounded-full blur-3xl opacity-30 animate-pulse"></div>
+        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 bg-blue-200 dark:bg-blue-900 rounded-full blur-3xl opacity-30"></div>
+
+        <div class="container mx-auto px-6 relative z-10 flex flex-col-reverse md:flex-row items-center">
+            <div class="md:w-1/2 mt-10 md:mt-0" data-aos="fade-right" data-aos-duration="1000">
+                <span class="inline-block py-1 px-3 rounded-full bg-brand-100 text-brand-800 text-xs font-bold tracking-wide mb-4 dark:bg-brand-900 dark:text-brand-300">MICROCRÉDITO SEGURO</span>
+                <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-6">Impulsione seus sonhos com <span class="text-brand-600">crédito rápido</span>.</h1>
+                <p class="text-lg text-gray-600 dark:text-gray-300 mb-8 leading-relaxed">Soluções financeiras sem burocracia. Dinheiro na conta em até 24h.</p>
+                <div class="flex gap-4">
+                    <a href="#contato" class="px-8 py-3 rounded-lg bg-brand-600 text-white font-semibold hover:bg-brand-700 transition shadow-lg hover:shadow-brand-500/50">Solicitar Agora</a>
+                    <a href="#about" class="px-8 py-3 rounded-lg border border-gray-300 dark:border-gray-600 hover:bg-gray-100 dark:hover:bg-gray-800 transition font-semibold">Saiba Mais</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center" data-aos="fade-left" data-aos-duration="1000">
+                <img src="https://images.unsplash.com/photo-1556742049-0cfed4f7a07d?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Finanças" class="rounded-2xl shadow-2xl border-4 border-white dark:border-gray-800 w-full max-w-md object-cover transform hover:scale-105 transition duration-500">
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-white dark:bg-gray-800">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold mb-4">Por que escolher a Facilita?</h2>
+                <div class="w-20 h-1 bg-brand-500 mx-auto rounded"></div>
+            </div>
+            <div id="features-grid" class="grid grid-cols-1 md:grid-cols-3 gap-10"></div>
+        </div>
+    </section>
+
+    <section id="services" class="py-20 bg-gray-50 dark:bg-gray-900">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+                <div data-aos="fade-right">
+                    <h2 class="text-3xl font-bold mb-2">Nossos Serviços</h2>
+                    <p class="text-gray-500 dark:text-gray-400">Modalidades pensadas para sua necessidade.</p>
+                </div>
+            </div>
+            <div id="services-grid" class="grid grid-cols-1 md:grid-cols-3 gap-8"></div>
+        </div>
+    </section>
+
+    <section id="pricing" class="py-20 bg-white dark:bg-gray-800 border-y border-gray-200 dark:border-gray-700">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-4" data-aos="fade-up">Taxas Transparentes</h2>
+            <p class="mb-12 text-gray-500" data-aos="fade-up" data-aos-delay="100">Escolha o plano que cabe no seu bolso.</p>
+            <div id="pricing-grid" class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto"></div>
+        </div>
+    </section>
+
+    <section id="contato" class="py-20 bg-brand-900 relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10"></div>
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="bg-white dark:bg-gray-900 rounded-2xl shadow-2xl overflow-hidden flex flex-col md:flex-row max-w-5xl mx-auto">
+                
+                <div class="md:w-5/12 bg-brand-600 p-10 text-white flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-6">Fale Conosco</h3>
+                        <p class="mb-6 text-brand-100">Preencha o formulário e nossa equipe entrará em contacto via WhatsApp instantaneamente.</p>
+                        <ul class="space-y-4">
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-phone"></i> +258 84 566 4271</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-envelope"></i> contato@facilitacredito.mz</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-location-dot"></i> Nacala-Porto, Moçambique</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="md:w-7/12 p-10">
+                    <h3 class="text-2xl font-bold mb-6 dark:text-white">Solicitar Contato</h3>
+                    <form id="leadForm" class="space-y-5">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Nome Completo</label>
+                                <input type="text" id="nome" required class="form-input" placeholder="Seu nome">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Profissão Atual</label>
+                                <input type="text" id="profissao" required class="form-input" placeholder="Ex: Professor">
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Cidade</label>
+                                <input type="text" id="cidade" required class="form-input" placeholder="Ex: Nampula">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Bairro</label>
+                                <input type="text" id="bairro" required class="form-input" placeholder="Ex: Ontupaia">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">WhatsApp / Contato</label>
+                            <input type="tel" id="contato-tel" required class="form-input" placeholder="Ex: 84 123 4567">
+                        </div>
+                        <button type="submit" class="w-full bg-brand-600 text-white py-3 rounded-lg font-bold hover:bg-brand-700 transition shadow-lg flex justify-center items-center gap-2">
+                            <span>Enviar e Ir para WhatsApp</span>
+                            <div class="loader" id="btn-loader"></div>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-10 border-t border-gray-800">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-gray-400 text-sm mb-6">© 2025 Facilita Microcréditos.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="javascript.js"></script>
+</body>
+</html>
